@@ -9,7 +9,7 @@ http://<address of the MPC>:8616/e16layout/
 
 How to use it: [the guide](docs/EDITOR.md).
 
-![The editor](https://raw.githubusercontent.com/JoeKays/mpc-oxi-e16/main/docs/images/editor.png)
+![The editor](docs/images/editor.png)
 
 > **It is only the editor.** What the E16 does on the MPC is the work of the scripts of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16), and they work without this
 > editor too. Without them you can make and save a mapping, but nothing uses it.
