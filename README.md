@@ -14,8 +14,8 @@ How to use it: [the guide](docs/EDITOR.md).
 > **It is only the editor.** What the E16 does on the MPC is the work of the scripts of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16), and they work without this
 > editor too. Without them you can make and save a mapping, but nothing uses it.
 
-> **Do not install it next to mpc-oxi-e16 v1.9.3 or older.** Those bring a web server of their own on the same port, and an editor. The next version of
-> mpc-oxi-e16 works with this one.
+> **Do not install it next to mpc-oxi-e16 v1.9.3 or older.** Those bring a web server of their own on the same port, and an editor.
+> Update to [v2.0.0](https://github.com/JoeKays/mpc-oxi-e16/releases/latest) with its `OXIE16Setup` first, that one works with it.
 
 > **There is no password.** Who can open the page can change the mapping and turn encoders. After the installation only the MPC itself can open it,
 > until you [open it for your network](https://github.com/JoeKays/mpc-live-web-server#who-can-open-the-pages).
