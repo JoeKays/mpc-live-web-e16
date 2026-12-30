@@ -15,7 +15,7 @@ sum() { echo "$(sha256sum "$1" | cut -d' ' -f1) $2"; }
     for f in live-web-e16.so $(cd web && ls); do sum "package/$f" "/data/mpc-addins/e16layout/$f"; done
 } > package/build.txt
 python3 "$MPC_VST/tools/release_addin.py" --dir package --version "$V" --repo JoeKays/mpc-live-web-e16 --license MIT -o dist \
-    --depends "live-web-server>=0.1.1" \
-    --about "The layout editor for the OXI E16 on the MPC, in a browser. No password; closed for the network until you open it." \
+    --depends "live-web-server>=0.2.0" \
+    --about "The layout editor for the OXI E16 on the MPC, in a browser. No password; closed for the network until you allow it on the MPC." \
     --requires "An MPC with 64-bit software (Gen2); tested on the MPC Live III with MPC OS 3.11. The scripts of JoeKays/mpc-oxi-e16 use what it saves"
 python3 "$MPC_VST/tools/catalog_check.py" dist/*.zip --catalog --expect-id e16layout --expect-repo JoeKays/mpc-live-web-e16

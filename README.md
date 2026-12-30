@@ -43,17 +43,15 @@ You need an MPC with 64-bit software (Gen2) and root access over SSH. It is test
 > **The Plugin Manager on the MPC does not install what this one needs.** Install **Live Web Server** there yourself.
 
 1. Install Live Web Server and Live Web E16. For the E16 itself also Live Library and OXI E16 for MPC
-2. The pages are closed for your network at first, and the Plugin Manager does not ask. Save your project, then open them once from a computer over SSH
-   (this restarts MPC, and there is no password: everybody in the network can use them then):
-
-   ```
-   ssh root@<address of the MPC> "sed -i 's/^bind=.*/bind=0.0.0.0/' /data/mpc-addins/live-web-server/live-web-server.conf && systemctl restart acvs"
-   ```
+2. The MPC asks on its screen whether your network may open the pages. Press `OK`, and once more in the second window. Then it shows the address.
+   There is no password: everybody in the network can use them then. The button `MENU` means no.
+   It is the script of OXI E16 for MPC that asks, with the E16 connected, or the Live Web Mixer. With the editor alone nobody asks:
+   [how to open the pages by hand](https://github.com/JoeKays/mpc-live-web-server#who-can-open-the-pages)
 3. Open `http://<address of the MPC>:8616/e16layout/`
 
 ### By hand
 
-1. [Live Web Server](https://github.com/JoeKays/mpc-live-web-server) 0.1.1 or newer. Its installer asks whether your network may open the pages
+1. [Live Web Server](https://github.com/JoeKays/mpc-live-web-server) 0.2.0 or newer. Its installer asks whether your network may open the pages
 2. Live Web E16: unpack the zip of a [release](https://github.com/JoeKays/mpc-live-web-e16/releases) on the MPC and run `sh install.sh` in its folder
 
 ### Good to know
