@@ -38,8 +38,25 @@ This is one of seven projects for the MPC. Take only what you need, they find ea
 
 You need an MPC with 64-bit software (Gen2) and root access over SSH. It is tested on an MPC Live III with MPC OS 3.11.
 
+### With the Plugin Manager
+
+> **The Plugin Manager on the MPC does not install what this one needs.** Install **Live Web Server** there yourself.
+
+1. Install Live Web Server and Live Web E16. For the E16 itself also Live Library and OXI E16 for MPC
+2. The pages are closed for your network at first, and the Plugin Manager does not ask. Save your project, then open them once from a computer over SSH
+   (this restarts MPC, and there is no password: everybody in the network can use them then):
+
+   ```
+   ssh root@<address of the MPC> "sed -i 's/^bind=.*/bind=0.0.0.0/' /data/mpc-addins/live-web-server/live-web-server.conf && systemctl restart acvs"
+   ```
+3. Open `http://<address of the MPC>:8616/e16layout/`
+
+### By hand
+
 1. [Live Web Server](https://github.com/JoeKays/mpc-live-web-server) 0.1.1 or newer. Its installer asks whether your network may open the pages
 2. Live Web E16: unpack the zip of a [release](https://github.com/JoeKays/mpc-live-web-e16/releases) on the MPC and run `sh install.sh` in its folder
+
+### Good to know
 
 `sh /data/mpc-addins/e16layout/uninstall.sh` removes it. Your `mapping.json` and `qlinks.json` stay in `MPC Documents/Devices/OXIE16/`.
 
