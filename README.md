@@ -20,6 +20,20 @@ How to use it: [the guide](docs/EDITOR.md).
 > **There is no password.** Who can open the page can change the mapping and turn encoders. After the installation only the MPC itself can open it,
 > until you [open it for your network](https://github.com/JoeKays/mpc-live-web-server#who-can-open-the-pages).
 
+## Works together with
+
+This is one of seven projects for the MPC. Take only what you need, they find each other. All are in the [Open MPC catalog](https://open-mpc.github.io/).
+
+| Project | What it does | Needs |
+| --- | --- | --- |
+| [Live Track Recorder](https://github.com/JoeKays/mpc-live-track-recorder) | an insert that records tracks live, one file each | - |
+| [Live Output Recorder](https://github.com/JoeKays/mpc-live-output-recorder) | records the outputs live, and gives mixer and E16 their meters | - |
+| [Live Web Mixer](https://github.com/JoeKays/mpc-live-web-mixer) | mixer and clips of the MPC in a browser | Live Library, Live Web Server |
+| [OXI E16 for MPC](https://github.com/JoeKays/mpc-oxi-e16) | the OXI E16 as a controller for mixer and Q-Links | Live Library |
+| **Live Web E16** (this one) | the layout editor for the OXI E16, in a browser | Live Web Server |
+| [Live Library](https://github.com/JoeKays/mpc-live-library) | what the script API of the MPC does not offer, for scripts | - |
+| [Live Web Server](https://github.com/JoeKays/mpc-live-web-server) | one web server for the pages of all of them | - |
+
 ## Install
 
 You need an MPC with 64-bit software (Gen2) and root access over SSH. It is tested on an MPC Live III with MPC OS 3.11.
