@@ -1,6 +1,6 @@
 # Live Web E16, the layout editor
 
-Looking for the faders on a tablet? See [MIXER.md](https://github.com/JoeKays/mpc-live-web-mixer).
+Looking for the faders on a tablet? See the [Live Web Mixer](https://github.com/JoeKays/mpc-live-web-mixer).
 
 The editor decides what every encoder of the E16 does: which channel, which parameter, what a press and a hold do,
 the label and the color. It runs in the browser, on a computer or a tablet. You do not need it to use the mixer: without
