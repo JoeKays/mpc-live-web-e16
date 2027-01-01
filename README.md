@@ -75,3 +75,8 @@ node tests/test_web_core.js && node tests/test_qlinks.js
 ```
 
 The font in `web/font.js` is from the E16 launcher by Charles Vestal, MIT (`web/LICENSE-e16-launcher`).
+
+## Not from Akai
+
+No software or firmware of Akai Professional or inMusic is in this repository. This project is not connected with Akai Professional or inMusic and not
+endorsed by them. Akai Professional and MPC are trademarks of inMusic Brands, Inc.
